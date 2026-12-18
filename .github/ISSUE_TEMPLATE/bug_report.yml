@@ -12,7 +12,7 @@ body:
     id: pre-flight
     attributes:
       label: Pre-flight Checklist
-      description: Please verify the following conditions before submitting:
+      description: Please verify the following conditions before submitting
       options:
         - label: I confirm this is not a security vulnerability (security issues must be reported privately via the Security tab or SECURITY.md).
           required: true
