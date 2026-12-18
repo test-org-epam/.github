@@ -10,7 +10,7 @@ We take the security of our open-source projects seriously. If you believe you h
 
 Instead, please report it privately using one of the following channels:
 
-1. **GitHub Private Vulnerability Reporting (Preferred):**
+1. **GitHub Private Vulnerability Reporting:**
    * Navigate to the **Security** (or **Security and quality**) tab of the affected repository.
    * Click the green **Report a vulnerability** button (or go to **Advisories → Report a vulnerability**) to open a confidential report directly with the maintainers.
 2. **Email:**
