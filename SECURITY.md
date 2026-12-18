@@ -24,6 +24,5 @@ To help us triage and resolve the issue as quickly as possible, please include:
 
 ## Response & Disclosure Process
 
-* We will acknowledge receipt of your report within **3 business days**.
 * We will keep you informed of our progress while we investigate the issue and prepare a patch.
 * Once a fix is released, confirmed security advisories will be published directly in the **Security → Advisories** tab of the affected repository.
